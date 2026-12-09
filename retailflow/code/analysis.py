@@ -21,6 +21,7 @@ plt.rcParams.update({'font.family':'DejaVu Sans','font.size':12,'axes.titlesize'
                      'axes.labelsize':12,'svg.fonttype':'none','figure.facecolor':'white'})
 
 def dump(path, obj):
+    path.parent.mkdir(parents=True,exist_ok=True)
     path.write_text(json.dumps(obj, indent=2, default=lambda x: x.item() if hasattr(x,'item') else str(x)))
 
 def clean_data():
@@ -133,7 +134,11 @@ def run():
         frame.to_csv(DATA/'derived'/f'{stem}.csv',index=False)
     export=all_baskets.drop(columns='products').reset_index();export.to_csv(DATA/'derived/uk_invoice_pilot_counts.csv',index=False)
     dump(DATA/'derived/summary.json',out);dump(ROOT/'appendices/deck_data.json',out)
-    manifest=json.loads((DATA/'source_manifest.json').read_text())
+    manifest_path=DATA/'source_manifest.json'
+    manifest=json.loads(manifest_path.read_text()) if manifest_path.exists() else {
+        'source_url':'https://archive.ics.uci.edu/dataset/352/online-retail',
+        'file':'Online Retail.xlsx','license':'CC BY 4.0',
+        'sha256':hashlib.sha256((DATA/'raw/Online Retail.xlsx').read_bytes()).hexdigest()}
     manifest.update(scope='Positive merchandise purchases in Jan-Nov 2011. UK invoice baskets. Select five-product picking pilot using Jan-Aug only, check Sep-Nov separately.',
                     analysis_revision='Warehouse picking-zone pilot, revised November 4, 2026',
                     changes='Original workbook unchanged. Same documented cleaning rules, plus derived order, pair and five-product pilot tables.')
@@ -144,7 +149,7 @@ def run():
              ('orders_per_calendar_day','derived numeric','Distinct purchase invoices divided by calendar days in the complete month, including zero-order days.'),
              ('weighted_degree','derived count','Sum of shared-basket edge weights incident to a node in the displayed five-product network. Edges can overlap in invoice identity.')]
     pd.DataFrame(derived,columns=['field','type','definition']).to_csv(DATA/'derived_dictionary.csv',index=False)
-    dump(ROOT/'code/versions.json',{p:importlib.metadata.version(p) for p in ['pandas','numpy','matplotlib','networkx','openpyxl','reportlab','nbformat','colorspacious']})
+    dump(ROOT/'code/versions.json',{p:importlib.metadata.version(p) for p in ['pandas','numpy','matplotlib','networkx','openpyxl']})
     make_charts(d,uk,early,late,all_baskets,monthly,product,eligible,g,out)
     print(json.dumps(out,indent=2,default=str));return out
 

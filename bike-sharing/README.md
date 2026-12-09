@@ -1,73 +1,41 @@
-**Bike Sharing Data Analysis Report**
+# Choose the Day With the Evidence in View
 
-**1. Introduction**
+I rebuilt the daily bike-demand analysis so someone can reproduce the metrics and inspect their denominators. The maintenance screen keeps filters, observation counts and simple forecast baselines visible.
 
-This project analyzes a bike sharing dataset to understand the key factors that influence bike rental demand. The main objective is to explore how variables such as season, weather conditions, and time impact the number of rentals. By identifying patterns and trends in the data, this project aims to provide insights that can support better decision-making for bike-sharing services.
+The data is **Capital Bikeshare in the United States, 2011–2012**, not Durham Region. Its 731 daily records are bundled with provenance and CC BY 4.0 attribution.
 
-The intended audience for this analysis includes city planners, transportation managers, and business analysts who are interested in optimizing bike-sharing operations. These users require clear and simple insights that highlight trends in usage rather than complex technical outputs.
+## Explore the working report
 
-**2. Dataset Description**
+Download or clone the repository and open [maintenance.html](maintenance.html). Filter year, month, weather and working-day status. Reset filters to restore all 731 days. Means are shown with their observation counts, and sparse subsets receive a warning.
 
-The dataset used in this project contains daily records of bike rentals along with several related variables. These include both numerical and categorical attributes such as temperature, humidity, wind speed, season, and weather conditions. The dataset meets the assignment requirements as it contains more than five attributes and includes a mix of data types.
+```bash
+# From the repository root:
+python -m pip install -r requirements.txt
+cd bike-sharing
+python analysis.py
+python -m unittest -v
+```
 
-During the initial exploration, the dataset was inspected using basic functions to understand its structure and content. The data was found to be well-organized, with no major missing values affecting the analysis. Some variables were renamed for clarity, and categorical variables such as season and weather were transformed into more readable labels to improve interpretation.
+The first 305 days of 2011 fit the initial calendar baselines; the final 60 days select between them. Calendar means then refit on all 2011 data. All 366 days of 2012 form the final comparison. A rolling previous-week baseline performs substantially better than the frozen calendar means in this run.
 
+The calendar alternatives tie on the late-2011 selection block: month cells unseen in training fall back to weekday means. The simpler weekday model remains the selected calendar reference.
 
+Actual weather is used for descriptive filtering, not supplied as a known-ahead forecasting feature. Casual and registered rider counts sum to the target and are excluded from forecasting inputs.
 
+[Complete evidence and test predictions](results/evidence.json) · [Dataset attribution](data/NOTICE.md)
 
+## Power BI source project
 
+The original PBIX was not available. I reconstructed an editable project with explicit Power Query, DAX and report definitions:
 
+[Open BikeMaintenance.pbip](powerbi/BikeMaintenance.pbip) · [Power Query](powerbi/RentalDays.m) · [DAX measures](powerbi/Measures.dax) · [Setup and validation](powerbi/README.md)
 
-**3. Data Analysis and KPIs**
+The PBIR JSON and field bindings are schema-checked. Native Power BI Desktop rendering, refresh and DAX execution still need a Windows Desktop check; the HTML report and Python analysis have been run. This is a reconstruction, not a recovered original PBIX.
 
-The analysis began by calculating key performance indicators (KPIs) to summarize overall rental activity. These included the total number of rentals, the average number of rentals per day, and the maximum and minimum rental values. These KPIs provide a quick overview of system usage and establish a baseline for further analysis.
+## What a maintenance view can conclude
 
+The lower-demand threshold is fixed from the 2011 training-year 25th percentile. It highlights observed candidate days; it does not identify an intra-day maintenance window, prove a weather effect or guarantee future demand. A local version would require an actual local dataset.
 
+The original [dashboard SVG](dashboard.svg) is retained as a historical coursework visual. New claims come from the reproducible pipeline.
 
-Further exploration involved grouping the data by season and weather conditions to identify differences in rental behavior. The results showed that bike rentals are significantly higher during warmer seasons such as summer and fall, while colder seasons have lower usage. Similarly, clear weather conditions are associated with higher rental counts, while poor weather reduces demand.
-
-
-
-
-
-A time-based analysis was also conducted using a line chart, which revealed fluctuations in rental activity over time. The data showed noticeable peaks during certain periods, indicating higher demand during specific seasons. Additionally, a positive relationship between temperature and rental counts was observed, suggesting that higher temperatures encourage more bike usage.
-
-A time-based visualization was created to observe how bike rental demand changes over time. This helps identify patterns, trends, and periods of peak usage.
-
-
-
-Comparative bar charts were used to clearly illustrate differences in average rental demand across seasons and weather conditions.
-
-
-
-A scatter plot was used to examine the relationship between temperature and bike rentals, providing insight into how environmental factors influence demand. 
-
-A correlation matrix was generated to analyze the relationships between numerical variables and identify which factors are most strongly associated with rental activity. 
-
-**4. Dashboard and Visualizations**
-
-A dashboard was created using Power BI to present the findings in a clear and interactive way.
-
-![Original Power BI dashboard](dashboard.svg)
-
-The dashboard includes key performance indicators and multiple visualizations to support comparative analysis.
-
-The KPI cards display the total number of rentals and the average rentals per day, providing a quick summary of system usage. The line chart illustrates rental trends over time, highlighting patterns and fluctuations in demand.
-
-The bar chart comparing seasons shows that average rentals are highest during summer and fall, confirming the strong seasonal influence on bike usage. Another bar chart compares weather conditions, demonstrating that clear weather leads to significantly higher rental activity compared to mist or rainy conditions.
-
-These visualizations make it easy to identify patterns and support data-driven decision-making.
-
-**5. Data Story and Insights**
-
-The analysis reveals that bike rental demand is strongly influenced by both seasonal and environmental factors. Warmer temperatures and favorable weather conditions lead to increased usage, while colder seasons and poor weather reduce demand.
-
-From a practical perspective, these insights can help city planners and bike-sharing operators better allocate resources, plan maintenance schedules, and optimize bike availability. For example, more bikes can be deployed during peak seasons, while fewer resources may be needed during periods of low demand.
-
-Overall, the project demonstrates how data can be used to uncover meaningful patterns and support informed decision-making in real-world scenarios.
-
-**6. Conclusion**
-
-In conclusion, this project successfully analyzed a bike sharing dataset to identify key factors influencing rental demand. Using KPIs, data visualization, and comparative analysis, clear patterns were identified that highlight the importance of seasonality and weather conditions.
-
-The use of Power BI allowed these insights to be presented in a visually effective way, making the findings accessible and easy to interpret. This project demonstrates the value of combining data analysis with visualization tools to create impactful data-driven stories.
+Implementation and documentation used AI assistance.

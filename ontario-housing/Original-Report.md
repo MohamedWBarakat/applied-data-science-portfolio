@@ -1,3 +1,5 @@
+> Historical coursework text, superseded by the corrected pipeline. The original notebook used a price-derived input, so its model rankings and accuracy claims are not valid evidence. Current published outputs are explicitly synthetic demonstrations. See README.md and analysis.py for the corrected workflow.
+
 > Archive of the course report. See [the project notes](README.md) for the issue found in the evaluation.
 
 **Ontario Housing Price Prediction Using Regression Models**

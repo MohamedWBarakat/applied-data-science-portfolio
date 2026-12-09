@@ -1,3 +1,5 @@
+> Historical coursework run. The current [equal-budget MNIST workbench](https://github.com/dw733/assignment3-mnist) adds a separate selection/calibration split, stress tests and an error gallery. The figures below describe the original tracked experiment.
+
 # MNIST and Learning Methods
 
 Mohamed Barakat | October 23, 2026
