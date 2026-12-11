@@ -1,5 +1,7 @@
 # RetailFlow: From Baskets to a Picking Decision
 
+Current standalone project: [dw733/retail-basket-layout-analysis](https://github.com/dw733/retail-basket-layout-analysis). This folder preserves the original coursework and portfolio history.
+
 The original Durham College Data Visualization group project is by Mohamed Barakat, Ahmed Barakat, Hasan Syed and Hoang Anh Nguyen. Mohamed led the story and contributed product-pair ranking and attachment analysis.
 
 The portfolio extension asks what the basket pattern would mean under explicit warehouse-layout assumptions. It selects five co-ordered products using January–August invoices, then compares fixed layouts on September–November invoices.

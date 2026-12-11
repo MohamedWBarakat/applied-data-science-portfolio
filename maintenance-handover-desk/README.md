@@ -1,5 +1,7 @@
 # Maintenance Handover Desk
 
+Current standalone project: [dw733/maintenance-handover-tracker](https://github.com/dw733/maintenance-handover-tracker). This folder preserves the original coursework and portfolio history.
+
 **The next shift inherits every unclear work record.**
 
 This desk helps a reviewer find missing owners, overdue records, unexplained blockers and closures without evidence. Every correction keeps its before-and-after state. A generated handover brief tells the next reviewer exactly which records still need attention.

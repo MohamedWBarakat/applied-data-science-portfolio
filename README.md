@@ -1,24 +1,33 @@
-# AI and Data Projects
+# Applied Data Science Portfolio
 
-I build projects around a question, an experiment and a decision someone can inspect. My background combines AI study, varsity soccer and practical maintenance/construction work. I use those interests to choose problems beyond a generic prediction demo.
+I am a third-year Honours Bachelor of Artificial Intelligence student at Durham College seeking a Summer 2027 student placement in IT, data analysis or reporting. My projects focus on preparing useful data, comparing models carefully, building small applications and explaining the limits of a result.
 
-## Featured projects
+## Project repositories
 
-| Project | Question | Inspect the work |
-|---|---|---|
-| [Grid Evidence](grid-evidence/) | When should incomplete electricity data stop a forecast? | Real IESO history, data gates, chronological evaluation and visible error tradeoffs |
-| [Maintenance Handover Desk](maintenance-handover-desk/) | What does the next shift need from an unfinished record? | SQLite, controlled corrections, import checks and before/after history |
-| [RetailFlow](retailflow/) | Would a shared picking zone make sense under explicit assumptions? | Early product selection, later basket checks and a layout simulator |
-| [Ontario housing](ontario-housing/) | When should an estimate ask for review? | Corrected feature boundary, calibration, baselines and a clearly synthetic runnable demo |
-| [Bike maintenance analysis](bike-sharing/) | Which observed days might be worth reviewing for maintenance? | Reproducible daily metrics, denominators, time-ordered baselines and Power BI source |
+Each project below has its own repository, setup instructions, source code and tests.
 
-The energy and handover apps are independent portfolio projects. RetailFlow preserves its group attribution. The housing and bike projects extend earlier coursework. The [historical MNIST report](mnist/Report.md) links to the separate training repository.
+| Project | Main tools | What it demonstrates |
+| --- | --- | --- |
+| [Ontario Electricity Demand Forecasting](https://github.com/dw733/ontario-electricity-demand-forecasting) | Python, scikit-learn, IESO hourly data | Chronological evaluation, data gates, baseline comparisons and forecast error bands |
+| [Maintenance Handover Tracker](https://github.com/dw733/maintenance-handover-tracker) | Python, SQLite, SQL, CSV | Versioned record edits, validated imports, audit history and handover reports |
+| [Bike-Sharing Demand Analysis](https://github.com/dw733/bike-sharing-demand-analysis) | Python, pandas, Power BI, DAX | Reproducible demand metrics, daily filters and time-ordered baselines |
+| [Retail Basket and Layout Analysis](https://github.com/dw733/retail-basket-layout-analysis) | Python, pandas, NetworkX, Matplotlib | Discovery/confirmation basket analysis and explicit layout simulations |
+| [Ontario Housing Price Regression](https://github.com/dw733/ontario-housing-price-regression) | Python, scikit-learn, pandas | Feature boundaries, separated evaluation blocks and a synthetic-data demonstration |
+| [Regression Model Validation](https://github.com/dw733/regression-model-validation) | Python, scikit-learn, nested cross-validation | Repeated model comparisons with reproducible experiment ledgers |
+| [MNIST Classification and Confidence Evaluation](https://github.com/dw733/mnist-classification-evaluation) | TensorFlow, Keras, NumPy | Equal-budget model comparisons, confidence policies and stress-case error galleries |
+| [Iris Classification API](https://github.com/dw733/iris-classification-api) | Python, Flask, REST, Docker | Validated requests, versioned model artifacts and automated API checks |
+| [Soccer Shot Tracker](https://github.com/dw733/soccer-shot-tracker) | Python, CSV, Matplotlib | Session records, matched practice comparisons and uncertainty intervals |
 
-## Other repositories
+## Start with these projects
 
-- [Regression experiment ledger](https://github.com/dw733/Mentor-s-assigned-projects-work): a repeated check of whether a modest model gain holds.
-- [Iris Request Laboratory](https://github.com/dw733/iris-classification-api): model versions, input contracts and support checks.
-- [Soccer session tracker](https://github.com/dw733/soccer-shot-tracker): matched drills, pitch entry and sampling uncertainty.
-- [MNIST error workbench](https://github.com/dw733/assignment3-mnist): equal-budget experiments, stress cases and confident mistakes.
+- **Electricity forecasting:** inspect public hourly data, withheld forecasts and time-ordered evaluation.
+- **Maintenance handover:** follow a record from an incomplete entry through a validated correction and audit history.
+- **Bike-sharing analysis:** inspect reporting measures, filters and the denominators behind daily averages.
 
-Each folder explains how to run it, where its data comes from and what its result does not establish. These are independent student projects, without employer affiliation or endorsement. Development used AI assistance; reproducible code, tests and measured outputs are included.
+## Coursework archive and attribution
+
+The original folders in this repository retain earlier coursework and portfolio history. Their READMEs point to the standalone repositories above, which are the current portfolio versions. Original reports and group attribution are preserved; the MNIST report is also available with its training repository.
+
+The housing demonstration uses synthetic records and does not establish Ontario market accuracy. The bike data describes a historical US system. Retail layout distances are simulations rather than measured workplace savings. Electricity results describe Ontario-wide demand and are not an OPG operating forecast. Power BI source definitions pass schema and binding checks; native Power BI Desktop rendering, refresh and DAX execution still require a Windows check.
+
+These are independent student projects with no employer affiliation or endorsement. Code and documentation used AI assistance. Each project includes code-reading notes, data provenance and reproducible checks so the work can be inspected and explained.

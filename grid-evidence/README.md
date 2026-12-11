@@ -1,5 +1,7 @@
 # Grid Evidence
 
+Current standalone project: [dw733/ontario-electricity-demand-forecasting](https://github.com/dw733/ontario-electricity-demand-forecasting). This folder preserves the original coursework and portfolio history.
+
 **An Ontario electricity forecast should come with its data problems attached.**
 
 Grid Evidence checks an actual IESO hourly demand snapshot before releasing an analysis. A missing recent hour, conflicting duplicate, invalid reading or delayed feed stops the forecast. When the data passes, the app compares a Ridge model with previous-day and previous-week baselines using a chronological experiment.

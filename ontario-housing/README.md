@@ -1,5 +1,7 @@
 # When Should a Price Estimate Ask for Review?
 
+Current standalone project: [dw733/ontario-housing-price-regression](https://github.com/dw733/ontario-housing-price-regression). This folder preserves the original coursework and portfolio history.
+
 The original notebook constructed a Zolo-style estimate from the target price and included it as an input. That leaked the answer. I replaced that workflow with an explicit allowlist of pre-estimate features and separate training, selection, calibration and test blocks.
 
 The current published run uses **480 synthetic demonstration records**. It verifies the software; it does not establish Ontario market accuracy. The original housing CSV was not available in the repository or recovered saved files.

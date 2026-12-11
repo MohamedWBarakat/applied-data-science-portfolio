@@ -88,6 +88,23 @@ class HandoverTests(unittest.TestCase):
         self.assertEqual(second['inserted'],0)
         self.assertEqual(self.store.snapshot()['summary']['total'],17)
 
+    def test_import_quarantines_every_row_above_the_5000_record_limit(self):
+        import csv
+        from io import StringIO
+        from handover.rules import FIELDS
+
+        stream = StringIO(newline='')
+        writer = csv.DictWriter(stream, fieldnames=FIELDS)
+        writer.writeheader()
+        template = {name: self.get('WO-1042')[name] for name in FIELDS}
+        for index in range(5001):
+            writer.writerow({**template, 'id': f'WO-LIMIT-{index:05d}'})
+        preview = self.store.preview_import(stream.getvalue())
+        self.assertEqual(len(preview['accepted']), 5000)
+        self.assertEqual(len(preview['rejected']), 1)
+        self.assertIn('5,000 records', preview['rejected'][0]['reason'])
+        self.assertEqual(self.store.snapshot()['summary']['total'], 15)
+
     def test_changed_import_is_rejected(self):
         text=(ROOT/'data/import_example.csv').read_text()
         digest=self.store.preview_import(text)['sha256']

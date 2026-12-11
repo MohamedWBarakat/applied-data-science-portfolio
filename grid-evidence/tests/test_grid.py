@@ -26,6 +26,12 @@ class GridEvidenceTests(unittest.TestCase):
         self.assertEqual(len(series),1)
         self.assertEqual(len(issues),3)
 
+    def test_duplicate_normalized_headers_cannot_silently_replace_demand(self):
+        text = ('Date,Hour,Ontario Demand, Ontario Demand\n'
+                '2025-01-01,1,15000,19000\n')
+        with self.assertRaisesRegex(ValueError, 'Duplicate normalized CSV columns'):
+            read_demand(text)
+
     def test_conflicting_duplicates_remove_the_entire_hour(self):
         text = 'Date,Hour,Market Demand,Ontario Demand\n2025-01-01,1,18000,15000\n2025-01-01,1,18000,15100\n2025-01-01,2,18000,15200\n'
         series, issues, _ = read_demand(text)

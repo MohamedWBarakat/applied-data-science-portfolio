@@ -17,7 +17,10 @@ def read_demand(text):
     if start is None:
         raise ValueError('Expected IESO columns Date, Hour, Market Demand, Ontario Demand.')
     reader = csv.DictReader(StringIO('\n'.join(lines[start:])))
-    fields = {name.strip().lower().replace(' ', ''): name for name in reader.fieldnames}
+    normalized = [name.strip().lower().replace(' ', '') for name in reader.fieldnames]
+    if len(set(normalized)) != len(normalized):
+        raise ValueError('Duplicate normalized CSV columns are not accepted.')
+    fields = dict(zip(normalized, reader.fieldnames))
     if not {'date', 'hour', 'ontariodemand'} <= fields.keys():
         raise ValueError('Date, Hour and Ontario Demand are required.')
     groups, issues = defaultdict(list), []

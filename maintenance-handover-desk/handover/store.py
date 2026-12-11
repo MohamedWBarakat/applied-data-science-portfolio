@@ -149,7 +149,7 @@ class Store:
         valid, rejected, seen = [], [], set()
         for line, row in enumerate(reader, start=2):
             try:
-                if line > 5002:
+                if line > 5001:
                     raise ValueError('Import at most 5,000 records at a time.')
                 if None in row or any(v is None for v in row.values()):
                     raise ValueError('Wrong number of CSV values.')
