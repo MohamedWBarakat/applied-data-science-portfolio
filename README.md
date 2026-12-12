@@ -6,6 +6,10 @@ I'm interested in software development, data analysis and data science, applied 
 
 My projects focus on preparing useful data, comparing models carefully, building small applications and explaining the limits of a result.
 
+## Programming languages
+
+Python, SQL, C++ and C#.
+
 ## Project repositories
 
 Each project below has its own repository, setup instructions, source code and tests.
