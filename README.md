@@ -28,7 +28,7 @@ Each project below has its own repository, setup instructions, source code and t
 | [Retail Basket and Layout Analysis](https://github.com/dw733/retail-basket-layout-analysis) | Python, pandas, NetworkX, Matplotlib | Discovery/confirmation basket analysis and explicit layout simulations |
 | [Ontario Housing Price Regression](https://github.com/dw733/ontario-housing-price-regression) | Python, scikit-learn, pandas | Feature boundaries, separated evaluation blocks and a synthetic-data demonstration |
 | [Regression Model Validation](https://github.com/dw733/regression-model-validation) | Python, scikit-learn, nested cross-validation | Repeated model comparisons with reproducible experiment ledgers |
-| [MNIST Classification and Confidence Evaluation](https://github.com/dw733/mnist-classification-evaluation) | TensorFlow, Keras, NumPy | Equal-budget model comparisons, confidence policies and stress-case error galleries |
+| [MNIST Classification and Confidence Evaluation](https://github.com/dw733/mnist-classification-evaluation) | TensorFlow, Keras, NumPy | Equal-epoch and batch-size comparisons, calibration-set routing cutoffs and held-out test degradation analysis |
 | [Iris Classification API](https://github.com/dw733/iris-classification-api) | Python, Flask, REST, Docker | Validated requests, versioned model artifacts and automated API checks |
 | [Soccer Shot Tracker](https://github.com/dw733/soccer-shot-tracker) | Python, CSV, Matplotlib | Session records, matched practice comparisons and uncertainty intervals |
 
