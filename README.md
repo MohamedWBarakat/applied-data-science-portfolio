@@ -8,7 +8,13 @@ My projects focus on preparing useful data, comparing models carefully, building
 
 ## Programming languages
 
-Python, SQL, C++ and C#.
+Python, SQL and C++.
+
+## How this repository is organised
+
+The standalone repositories below are the current portfolio versions. They hold the up-to-date code, tests and documentation.
+
+The folders in this repository are the earlier coursework history. Some are ancestors of the standalone repositories and some hold work with no separate repository. They are kept for attribution and record-keeping, not as current portfolio pieces. Where a folder and a repository describe the same project, the repository is the version to read.
 
 ## Project repositories
 
