@@ -6,7 +6,9 @@ I'm interested in software development, data analysis and data science, applied 
 
 The projects I’m involved in focus on preparing useful data, comparing models carefully, building small applications and explaining the limits of a result.
 
-My independent portfolio projects and later portfolio extensions were developed with support from AI coding agents. I’m continuing to review their code and strengthen my understanding while learning and applying the tools listed here. Coursework and group projects are identified separately, with their original contributor credits.
+Coursework and group projects are identified separately, with their original contributor credits.
+
+AI assistance.
 
 ## Programming languages
 
@@ -46,4 +48,4 @@ The original folders in this repository retain earlier coursework and portfolio 
 
 The housing demonstration uses synthetic records and does not establish Ontario market accuracy. The bike data describes a historical US system. Retail layout distances are simulations rather than measured workplace savings. Electricity results describe Ontario-wide demand and are not an OPG operating forecast. Power BI source definitions pass schema and binding checks; native Power BI Desktop rendering, refresh and DAX execution still require a Windows check.
 
-The independent portfolio projects and later extensions have no employer affiliation or endorsement. AI coding support for those versions is documented in their READMEs. Original coursework reports and team credits are retained separately. Code-reading notes, data provenance and reproducible checks help make the portfolio versions inspectable.
+The independent portfolio projects and later extensions have no employer affiliation or endorsement. Original coursework reports and team credits are retained separately. Code-reading notes, data provenance and reproducible checks help make the portfolio versions inspectable.
