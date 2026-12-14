@@ -1,5 +1,7 @@
 # Maintenance Handover Desk
 
+Student learning project with assisted development. I’m involved in developing the project and am continuing to review the implementation while learning and applying SQL, record validation and application workflows.
+
 Current standalone project: [dw733/maintenance-handover-tracker](https://github.com/dw733/maintenance-handover-tracker). This folder preserves the original coursework and portfolio history.
 
 **The next shift inherits every unclear work record.**
