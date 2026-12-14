@@ -2,7 +2,7 @@
 
 This project began as coursework. The current version is an independent portfolio revision.
 
-AI assistance.
+I used AI assistance when I ran into problems or gaps in my knowledge.
 
 Current standalone project: [dw733/ontario-housing-price-regression](https://github.com/dw733/ontario-housing-price-regression). This folder preserves the original coursework and portfolio history.
 
