@@ -1,5 +1,7 @@
 # Grid Evidence
 
+Student learning project with assisted development. I’m involved in developing the project and am continuing to review the implementation while learning and applying data validation and time-ordered forecasting.
+
 Current standalone project: [dw733/ontario-electricity-demand-forecasting](https://github.com/dw733/ontario-electricity-demand-forecasting). This folder preserves the original coursework and portfolio history.
 
 **An Ontario electricity forecast should come with its data problems attached.**
