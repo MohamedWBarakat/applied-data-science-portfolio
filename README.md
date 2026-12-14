@@ -6,7 +6,7 @@ I'm interested in software development, data analysis and data science, applied 
 
 The projects I’m involved in focus on preparing useful data, comparing models carefully, building small applications and explaining the limits of a result.
 
-These projects show work I’ve been involved in through coursework and assisted portfolio development. I’m continuing to review the code and strengthen my understanding while learning and applying the tools listed here.
+These projects show work I’ve been involved in through coursework and portfolio development supported by AI coding agents. I’m continuing to review the code and strengthen my understanding while learning and applying the tools listed here.
 
 ## Programming languages
 
