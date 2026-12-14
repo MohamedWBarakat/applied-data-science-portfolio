@@ -2,7 +2,7 @@
 
 The original group course project and team contributions are described below. The current version includes a later independent portfolio extension.
 
-AI assistance.
+I used AI assistance when I ran into problems or gaps in my knowledge.
 
 Current standalone project: [dw733/retail-basket-layout-analysis](https://github.com/dw733/retail-basket-layout-analysis). This folder preserves the original coursework and portfolio history.
 
