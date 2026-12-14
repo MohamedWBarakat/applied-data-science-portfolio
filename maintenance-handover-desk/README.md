@@ -1,6 +1,8 @@
 # Maintenance Handover Desk
 
-Student learning project developed with help from AI coding agents. I’m involved in developing the project and am continuing to review the implementation while learning and applying SQL, record validation and application workflows.
+Student learning project.
+
+AI assistance.
 
 Current standalone project: [dw733/maintenance-handover-tracker](https://github.com/dw733/maintenance-handover-tracker). This folder preserves the original coursework and portfolio history.
 
@@ -76,4 +78,3 @@ The suite exercises rejected closures and atomicity, saved before/after evidence
 
 It demonstrates work that student data/IT roles often involve: organizing records, preparing reports, checking incomplete information, handling corrections and maintaining a clear history. The workflow fits OPG maintenance/stores reporting, municipal facilities or service records, and business data operations. This is an independent student project with no employer affiliation or endorsement.
 
-Implementation, documentation and tests used AI assistance. Review the code and practise the walkthrough before representing the work in an interview.
