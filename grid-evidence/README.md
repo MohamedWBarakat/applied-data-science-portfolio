@@ -1,6 +1,8 @@
 # Grid Evidence
 
-Student learning project developed with help from AI coding agents. I’m involved in developing the project and am continuing to review the implementation while learning and applying data validation and time-ordered forecasting.
+Student learning project.
+
+AI assistance.
 
 Current standalone project: [dw733/ontario-electricity-demand-forecasting](https://github.com/dw733/ontario-electricity-demand-forecasting). This folder preserves the original coursework and portfolio history.
 
@@ -98,4 +100,3 @@ Copyright © 2004-2026 Independent Electricity System Operator, all rights reser
 
 Data is governed by the [IESO terms](https://www.ieso.ca/terms-of-use), not the project's code licence. Report values may include revisions published after the original delivery date. This is a retrospective analysis, not a point-in-time archive. It is an independent student portfolio project, with no OPG or IESO affiliation or endorsement.
 
-Implementation, documentation and test development used AI assistance. The included explanation guide and reproducible outputs are intended to support understanding and review of the actual code.
