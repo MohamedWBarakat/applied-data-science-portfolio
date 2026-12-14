@@ -1,6 +1,8 @@
 # Choose the Day With the Evidence in View
 
-This project began as coursework. The current independent portfolio revision was developed with help from AI coding agents. I’m continuing to review that revision while learning and applying demand analysis, reporting and Power BI.
+This project began as coursework. The current version is an independent portfolio revision.
+
+AI assistance.
 
 Current standalone project: [dw733/bike-sharing-demand-analysis](https://github.com/dw733/bike-sharing-demand-analysis). This folder preserves the original coursework and portfolio history.
 
@@ -42,4 +44,3 @@ The lower-demand threshold is fixed from the 2011 training-year 25th percentile.
 
 The original [dashboard SVG](dashboard.svg) is retained as a historical coursework visual. New claims come from the reproducible pipeline.
 
-The later portfolio revision and its documentation used AI assistance.
