@@ -2,7 +2,7 @@
 
 Student learning project.
 
-AI assistance.
+I used AI assistance when I ran into problems or gaps in my knowledge.
 
 Current standalone project: [dw733/maintenance-handover-tracker](https://github.com/dw733/maintenance-handover-tracker). This folder preserves the original coursework and portfolio history.
 
