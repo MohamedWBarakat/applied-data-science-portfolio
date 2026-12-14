@@ -2,7 +2,7 @@
 
 Student learning project.
 
-AI assistance.
+I used AI assistance when I ran into problems or gaps in my knowledge.
 
 Current standalone project: [dw733/ontario-electricity-demand-forecasting](https://github.com/dw733/ontario-electricity-demand-forecasting). This folder preserves the original coursework and portfolio history.
 
