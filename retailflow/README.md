@@ -1,6 +1,6 @@
 # RetailFlow: From Baskets to a Picking Decision
 
-Group course project with an assisted portfolio extension. I’m continuing to review the extension while learning and applying basket analysis and layout simulation; the original team contributions are described below.
+Group course project with a portfolio extension developed with help from AI coding agents. I’m continuing to review the extension while learning and applying basket analysis and layout simulation; the original team contributions are described below.
 
 Current standalone project: [dw733/retail-basket-layout-analysis](https://github.com/dw733/retail-basket-layout-analysis). This folder preserves the original coursework and portfolio history.
 
