@@ -1,6 +1,8 @@
 # RetailFlow: From Baskets to a Picking Decision
 
-The original group course project and team contributions are described below. A later independent portfolio extension was developed with help from AI coding agents. I’m continuing to review that extension while learning and applying basket analysis and layout simulation.
+The original group course project and team contributions are described below. The current version includes a later independent portfolio extension.
+
+AI assistance.
 
 Current standalone project: [dw733/retail-basket-layout-analysis](https://github.com/dw733/retail-basket-layout-analysis). This folder preserves the original coursework and portfolio history.
 
@@ -42,4 +44,4 @@ python -m unittest -v
 
 A real pilot needs measured travel paths, item dimensions, replenishment and storage constraints. A controlled comparison should then measure pick time and errors while accounting for order mix. The layout simulator makes those missing assumptions visible instead of turning basket co-occurrence into an unsupported savings claim.
 
-The original group contribution is preserved. The independent portfolio extension and documentation used AI assistance.
+The original group contribution is preserved.
