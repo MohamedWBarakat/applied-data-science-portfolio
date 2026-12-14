@@ -1,6 +1,6 @@
 # Choose the Day With the Evidence in View
 
-Coursework-based learning project with assisted development. I’m continuing to review the implementation while learning and applying demand analysis, reporting and Power BI.
+Coursework-based learning project developed with help from AI coding agents. I’m continuing to review the implementation while learning and applying demand analysis, reporting and Power BI.
 
 Current standalone project: [dw733/bike-sharing-demand-analysis](https://github.com/dw733/bike-sharing-demand-analysis). This folder preserves the original coursework and portfolio history.
 
