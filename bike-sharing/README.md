@@ -1,8 +1,10 @@
 # Choose the Day With the Evidence in View
 
+Coursework-based learning project with assisted development. I’m continuing to review the implementation while learning and applying demand analysis, reporting and Power BI.
+
 Current standalone project: [dw733/bike-sharing-demand-analysis](https://github.com/dw733/bike-sharing-demand-analysis). This folder preserves the original coursework and portfolio history.
 
-I rebuilt the daily bike-demand analysis so someone can reproduce the metrics and inspect their denominators. The maintenance screen keeps filters, observation counts and simple forecast baselines visible.
+The revised daily bike-demand analysis is structured so someone can reproduce the metrics and inspect their denominators. The maintenance screen keeps filters, observation counts and simple forecast baselines visible.
 
 The data is **Capital Bikeshare in the United States, 2011–2012**, not Durham Region. Its 731 daily records are bundled with provenance and CC BY 4.0 attribution.
 
@@ -28,7 +30,7 @@ Actual weather is used for descriptive filtering, not supplied as a known-ahead 
 
 ## Power BI source project
 
-The original PBIX was not available. I reconstructed an editable project with explicit Power Query, DAX and report definitions:
+The original PBIX was not available. The repository contains a reconstructed editable project with explicit Power Query, DAX and report definitions:
 
 [Open BikeMaintenance.pbip](powerbi/BikeMaintenance.pbip) · [Power Query](powerbi/RentalDays.m) · [DAX measures](powerbi/Measures.dax) · [Setup and validation](powerbi/README.md)
 
