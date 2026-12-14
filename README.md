@@ -8,7 +8,7 @@ The projects I’m involved in focus on preparing useful data, comparing models 
 
 Coursework and group projects are identified separately, with their original contributor credits.
 
-AI assistance.
+I used AI assistance when I ran into problems or gaps in my knowledge.
 
 ## Programming languages
 
