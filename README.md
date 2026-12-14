@@ -4,7 +4,9 @@ I'm a third-year Honours Bachelor of Artificial Intelligence student at Durham C
 
 I'm interested in software development, data analysis and data science, applied AI and machine learning, and business intelligence and reporting. I'm also open to related student roles in IT and application support, software testing and quality assurance (QA), data engineering or automation.
 
-My projects focus on preparing useful data, comparing models carefully, building small applications and explaining the limits of a result.
+The projects I’m involved in focus on preparing useful data, comparing models carefully, building small applications and explaining the limits of a result.
+
+These projects show work I’ve been involved in through coursework and assisted portfolio development. I’m continuing to review the code and strengthen my understanding while learning and applying the tools listed here.
 
 ## Programming languages
 
@@ -20,7 +22,7 @@ The folders in this repository are the earlier coursework history. Some are ance
 
 Each project below has its own repository, setup instructions, source code and tests.
 
-| Project | Main tools | What it demonstrates |
+| Project | Main tools | Learning focus |
 | --- | --- | --- |
 | [Ontario Electricity Demand Forecasting](https://github.com/dw733/ontario-electricity-demand-forecasting) | Python, scikit-learn, IESO hourly data | Chronological evaluation, data gates, baseline comparisons and forecast error bands |
 | [Maintenance Handover Tracker](https://github.com/dw733/maintenance-handover-tracker) | Python, SQLite, SQL, CSV | Versioned record edits, validated imports, audit history and handover reports |
