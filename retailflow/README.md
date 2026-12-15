@@ -1,10 +1,10 @@
 # RetailFlow: From Baskets to a Picking Decision
 
-The original group course project and team contributions are described below. The current version includes a later independent portfolio extension.
+I continued developing this group course project through a personal portfolio extension. The original team and contributions are listed below.
 
 I used AI assistance when I ran into problems or gaps in my knowledge.
 
-Current standalone project: [dw733/retail-basket-layout-analysis](https://github.com/dw733/retail-basket-layout-analysis). This folder preserves the original coursework and portfolio history.
+Current standalone project: [dw733/retail-basket-layout-analysis](https://github.com/dw733/retail-basket-layout-analysis). This folder contains an earlier version of the project.
 
 The original Durham College Data Visualization group project is by Mohamed Barakat, Ahmed Barakat, Hasan Syed and Hoang Anh Nguyen. Mohamed led the story and contributed product-pair ranking and attachment analysis.
 
@@ -43,5 +43,3 @@ python -m unittest -v
 ## The next useful measurement
 
 A real pilot needs measured travel paths, item dimensions, replenishment and storage constraints. A controlled comparison should then measure pick time and errors while accounting for order mix. The layout simulator makes those missing assumptions visible instead of turning basket co-occurrence into an unsupported savings claim.
-
-The original group contribution is preserved.
