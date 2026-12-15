@@ -4,7 +4,7 @@ Student learning project.
 
 I used AI assistance when I ran into problems or gaps in my knowledge.
 
-Current standalone project: [dw733/ontario-electricity-demand-forecasting](https://github.com/dw733/ontario-electricity-demand-forecasting). This folder preserves the original coursework and portfolio history.
+Current standalone project: [dw733/ontario-electricity-demand-forecasting](https://github.com/dw733/ontario-electricity-demand-forecasting). This folder contains an earlier version of the project.
 
 **An Ontario electricity forecast should come with its data problems attached.**
 
