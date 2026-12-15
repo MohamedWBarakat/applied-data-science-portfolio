@@ -1,10 +1,10 @@
 # When Should a Price Estimate Ask for Review?
 
-This project began as coursework. The current version is an independent portfolio revision.
+I started this project in class and continued developing it for my portfolio.
 
 I used AI assistance when I ran into problems or gaps in my knowledge.
 
-Current standalone project: [dw733/ontario-housing-price-regression](https://github.com/dw733/ontario-housing-price-regression). This folder preserves the original coursework and portfolio history.
+Current standalone project: [dw733/ontario-housing-price-regression](https://github.com/dw733/ontario-housing-price-regression). This folder contains an earlier version of the project.
 
 The original notebook constructed a Zolo-style estimate from the target price and included it as an input. That leaked the answer. The revised implementation replaces that workflow with an explicit allowlist of pre-estimate features and separate training, selection, calibration and test blocks.
 
