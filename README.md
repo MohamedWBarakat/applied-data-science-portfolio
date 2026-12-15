@@ -6,9 +6,9 @@ I'm interested in software development, data analysis and data science, applied 
 
 The projects I’m involved in focus on preparing useful data, comparing models carefully, building small applications and explaining the limits of a result.
 
-Coursework and group projects are identified separately, with their original contributor credits.
+I’m building my skills through personal projects, coursework and team collaborations.
 
-I used AI assistance when I ran into problems or gaps in my knowledge.
+I used AI assistance when I got stuck while developing my personal projects and later extensions.
 
 ## Programming languages
 
@@ -16,9 +16,9 @@ Python, SQL and C++.
 
 ## How this repository is organised
 
-The standalone repositories below are the current portfolio versions. They hold the up-to-date code, tests and documentation.
+The links below take you to the latest projects, including their code, tests and documentation.
 
-The folders in this repository are the earlier coursework history. Some are ancestors of the standalone repositories and some hold work with no separate repository. They are kept for attribution and record-keeping, not as current portfolio pieces. Where a folder and a repository describe the same project, the repository is the version to read.
+The folders in this repository contain earlier coursework and project versions, along with some work that has no separate repository.
 
 ## Project repositories
 
@@ -42,10 +42,10 @@ Each project below has its own repository, setup instructions, source code and t
 - **Maintenance handover:** follow a record from an incomplete entry through a validated correction and audit history.
 - **Bike-sharing analysis:** inspect reporting measures, filters and the denominators behind daily averages.
 
-## Coursework archive and attribution
+## Earlier coursework and project versions
 
-The original folders in this repository retain earlier coursework and portfolio history. Their READMEs point to the standalone repositories above, which are the current portfolio versions. Original reports and group attribution are preserved; the MNIST report is also available with its training repository.
+Earlier reports and team contributions are included in the project folders. Their READMEs link to the latest versions above. The MNIST report is also available in its training repository.
 
 The housing demonstration uses synthetic records and does not establish Ontario market accuracy. The bike data describes a historical US system. Retail layout distances are simulations rather than measured workplace savings. Electricity results describe Ontario-wide demand and are not an OPG operating forecast. Power BI source definitions pass schema and binding checks; native Power BI Desktop rendering, refresh and DAX execution still require a Windows check.
 
-The independent portfolio projects and later extensions have no employer affiliation or endorsement. Original coursework reports and team credits are retained separately. Code-reading notes, data provenance and reproducible checks help make the portfolio versions inspectable.
+These personal projects and later extensions are independent of my employers. Each project explains the code, where the data came from and how to run it.
