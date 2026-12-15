@@ -1,10 +1,10 @@
 # Choose the Day With the Evidence in View
 
-This project began as coursework. The current version is an independent portfolio revision.
+I started this project in class and continued developing it for my portfolio.
 
 I used AI assistance when I ran into problems or gaps in my knowledge.
 
-Current standalone project: [dw733/bike-sharing-demand-analysis](https://github.com/dw733/bike-sharing-demand-analysis). This folder preserves the original coursework and portfolio history.
+Current standalone project: [dw733/bike-sharing-demand-analysis](https://github.com/dw733/bike-sharing-demand-analysis). This folder contains an earlier version of the project.
 
 The revised daily bike-demand analysis is structured so someone can reproduce the metrics and inspect their denominators. The maintenance screen keeps filters, observation counts and simple forecast baselines visible.
 
