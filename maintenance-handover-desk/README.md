@@ -4,7 +4,7 @@ Student learning project.
 
 I used AI assistance when I ran into problems or gaps in my knowledge.
 
-Current standalone project: [dw733/maintenance-handover-tracker](https://github.com/dw733/maintenance-handover-tracker). This folder preserves the original coursework and portfolio history.
+Current standalone project: [dw733/maintenance-handover-tracker](https://github.com/dw733/maintenance-handover-tracker). This folder contains an earlier version of the project.
 
 **The next shift inherits every unclear work record.**
 
@@ -74,7 +74,7 @@ The suite exercises rejected closures and atomicity, saved before/after evidence
 - `data/`: documented demonstration fixtures and a mixed-quality import example.
 - [docs/INTERVIEW_GUIDE.md](docs/INTERVIEW_GUIDE.md): explanation prompts and suggested next experiments.
 
-## Why this belongs in the portfolio
+## What I learned
 
-It demonstrates work that student data/IT roles often involve: organizing records, preparing reports, checking incomplete information, handling corrections and maintaining a clear history. The workflow fits OPG maintenance/stores reporting, municipal facilities or service records, and business data operations. This is an independent student project with no employer affiliation or endorsement.
+This project helped me practise organizing records, preparing reports, checking incomplete information and keeping track of corrections. This is an independent student project with no employer affiliation or endorsement.
 
