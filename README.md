@@ -4,31 +4,33 @@ I’m a third-year Honours Bachelor of Artificial Intelligence student at Durham
 
 [GitHub profile](https://github.com/dw733) · [Résumé](https://github.com/dw733/dw733/blob/main/resume/Resume_Mohamed_Barakat.pdf) · [LinkedIn](https://www.linkedin.com/in/mohamed-barakat-265957205/)
 
-Start with the handover tracker to try a work-order correction, or compare grid forecasts during high-demand hours. Each demo is a self-contained HTML file. Save it and open it in a browser.
+[**Open the interactive portfolio**](https://dw733.github.io/applied-data-science-portfolio/)
+
+All nine demos run in your browser. Try closing a work order without an owner, compare forecasts during peak demand or log a tackle on the pitch. The project repositories include the full code and instructions for running the Python apps locally.
 
 ## Applications and software testing
 
 | Project | What to try | Tools | Demo |
 | --- | --- | --- | --- |
-| [Maintenance handover](https://github.com/dw733/maintenance-handover-tracker) | Inspect 315 simulated records and try closing an overdue order. | Python, SQLite, SQL | [Download HTML](https://github.com/dw733/maintenance-handover-tracker/raw/refs/heads/main/explore.html) |
-| [Soccer practice](https://github.com/dw733/soccer-shot-tracker) | Log defensive actions, see a pitch heatmap and compare sessions. | JavaScript, Python, CSV | [Download HTML](https://github.com/dw733/soccer-shot-tracker/raw/refs/heads/main/web/training.html) |
-| [Iris API](https://github.com/dw733/iris-classification-api) | Compare valid measurements with a units mistake. The repository includes the Flask service and Swagger UI. | Flask, Docker, scikit-learn | [Download HTML](https://github.com/dw733/iris-classification-api/raw/refs/heads/main/explore.html) |
+| [Maintenance handover](https://github.com/dw733/maintenance-handover-tracker) | Inspect 315 simulated records and try closing an overdue order. | Python, SQLite, SQL | [Open demo](https://dw733.github.io/applied-data-science-portfolio/handover.html) |
+| [Soccer practice](https://github.com/dw733/soccer-shot-tracker) | Log defensive actions, see a pitch heatmap and compare sessions. | JavaScript, Python, CSV | [Open demo](https://dw733.github.io/applied-data-science-portfolio/soccer.html) |
+| [Iris API](https://github.com/dw733/iris-classification-api) | Compare valid measurements with a units mistake. The repository includes the Flask service and Swagger UI. | Flask, Docker, scikit-learn | [Open demo](https://dw733.github.io/applied-data-science-portfolio/iris.html) |
 
 ## Data analysis and reporting
 
 | Project | What to try | Tools | Demo |
 | --- | --- | --- | --- |
-| [Bike sharing](https://github.com/dw733/bike-sharing-demand-analysis) | Explore hourly demand and the number of observed days behind each average. | SQL, Python, Power BI source | [Download HTML](https://github.com/dw733/bike-sharing-demand-analysis/raw/refs/heads/main/explore.html) |
-| [RetailFlow](https://github.com/dw733/retail-basket-layout-analysis) | Compare 12 products in the same shelf slots with and without refill trips. | pandas, SQL, simulation | [Download HTML](https://github.com/dw733/retail-basket-layout-analysis/raw/refs/heads/main/explore.html) |
-| [Ontario listing prices](https://github.com/dw733/ontario-housing-price-regression) | Inspect asking-price errors in unseen geographic cells using historical 2016 data. | Random forest, pandas | [Download HTML](https://github.com/dw733/ontario-housing-price-regression/raw/refs/heads/main/explore.html) |
+| [Bike sharing](https://github.com/dw733/bike-sharing-demand-analysis) | Explore hourly demand and the number of observed days behind each average. | SQL, Python, Power BI source | [Open demo](https://dw733.github.io/applied-data-science-portfolio/bikes.html) |
+| [RetailFlow](https://github.com/dw733/retail-basket-layout-analysis) | Compare 12 products in the same shelf slots with and without refill trips. | pandas, SQL, simulation | [Open demo](https://dw733.github.io/applied-data-science-portfolio/retail.html) |
+| [Ontario listing prices](https://github.com/dw733/ontario-housing-price-regression) | Inspect asking-price errors in unseen geographic cells using historical 2016 data. | Random forest, pandas | [Open demo](https://dw733.github.io/applied-data-science-portfolio/housing.html) |
 
 ## Machine learning and evaluation
 
 | Project | What to try | Tools | Demo |
 | --- | --- | --- | --- |
-| [Ontario electricity demand](https://github.com/dw733/ontario-electricity-demand-forecasting) | Compare five methods across eight quarters and inspect peak-hour errors. | IESO data, scikit-learn | [Download HTML](https://github.com/dw733/ontario-electricity-demand-forecasting/raw/refs/heads/main/explore.html) |
-| [Handwritten digits](https://github.com/dw733/mnist-classification-evaluation) | Draw a digit and see how a review threshold affects coverage. | TensorFlow, Keras | [Download HTML](https://github.com/dw733/mnist-classification-evaluation/raw/refs/heads/main/draw.html) |
-| [Regression validation](https://github.com/dw733/regression-model-validation) | Check whether a single-split improvement survives 15 comparisons. | Nested cross-validation | [Download HTML](https://github.com/dw733/regression-model-validation/raw/refs/heads/main/explore.html) |
+| [Ontario electricity demand](https://github.com/dw733/ontario-electricity-demand-forecasting) | Compare five methods across eight quarters and inspect peak-hour errors. | IESO data, scikit-learn | [Open demo](https://dw733.github.io/applied-data-science-portfolio/electricity.html) |
+| [Handwritten digits](https://github.com/dw733/mnist-classification-evaluation) | Draw a digit and see how a review threshold affects coverage. | TensorFlow, Keras | [Open demo](https://dw733.github.io/applied-data-science-portfolio/digits.html) |
+| [Regression validation](https://github.com/dw733/regression-model-validation) | Check whether a single-split improvement survives 15 comparisons. | Nested cross-validation | [Open demo](https://dw733.github.io/applied-data-science-portfolio/regression.html) |
 
 ## Earlier work
 
