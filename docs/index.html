@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mohamed Barakat · Software, data and AI projects</title>
+<meta name="description" content="Try nine interactive projects by Mohamed Barakat, an AI student at Durham College. Explore maintenance records, Ontario electricity demand and soccer training sessions.">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#132838;--muted:#475b69;--line:#cdd6d7;--link:#1756b2}
+body{background:#f8f9f6;color:var(--ink);font:16px/1.5 system-ui,Arial,sans-serif;margin:0}
+main,nav,footer{width:min(1120px,91%);margin:auto}
+a{color:inherit;text-decoration:none}a:focus-visible{outline:3px solid #2f61d2;outline-offset:4px}
+nav,footer,.row,.label{display:flex;align-items:center;gap:24px}
+nav{padding:22px 0;border-bottom:1px solid var(--line);font-weight:600;font-size:14px}
+nav strong{margin-right:auto;letter-spacing:-.05em;font-size:21px}
+nav a:hover,footer a:hover{text-decoration:underline}
+header{padding:44px 0 36px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(40px,6.6vw,80px);letter-spacing:-.063em;line-height:1.08;font-weight:680}
+header p{font-size:clamp(17px,2vw,21px);max-width:760px;margin-top:17px;color:var(--muted)}
+h2,.tag{font:600 13px/1.4 ui-monospace,monospace;letter-spacing:.09em;text-transform:uppercase}
+.label{margin-bottom:16px}
+.label:after{content:"";height:1px;flex:1;background:var(--line)}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:44px}
+.card{background:white;border-radius:15px;overflow:hidden;border:1px solid #d8e0e0;display:flex;flex-direction:column}
+.picture{display:block;width:100%;height:auto}
+.copy{padding:21px;display:flex;flex-direction:column;flex:1}
+h3{font-size:21px;letter-spacing:-.036em;line-height:1.2}
+.copy p,.row p{color:var(--muted);font-size:15px}
+.copy p{margin:11px 0 20px}
+.go{margin-top:auto;font-weight:650;color:var(--link);display:flex;justify-content:space-between;align-items:center}
+.go span,.row span{font-size:21px;line-height:1}
+.card:hover{border-color:#7596b0;box-shadow:0 6px 18px #0f27310d}
+.card:hover .go,.row:hover h3{text-decoration:underline}
+.row{padding:17px 4px;border-bottom:1px solid var(--line)}
+.row h3{width:29%;font-size:18px}
+.row p{flex:1}.row span{color:var(--link)}
+footer{justify-content:space-between;font-size:14px;padding:30px 0 44px;color:var(--muted)}
+footer a{color:var(--link);font-weight:600}
+@media(max-width:850px){
+.features{grid-template-columns:1fr}
+.card{display:grid;grid-template-columns:40% 1fr}
+.picture{height:100%;object-fit:contain}
+.row h3{width:34%}
+}
+@media(max-width:620px){
+nav{gap:12px;font-size:13px;padding:16px 0}
+header{padding:32px 0}
+.card{display:flex}
+.row{display:grid;grid-template-columns:1fr auto;gap:6px 14px}
+.row h3{width:100%}.row span{grid-area:1/2/3/3}
+footer{align-items:start;flex-direction:column;gap:10px}
+}
+</style>
+</head>
+<body>
+<nav aria-label="Profile">
+<strong>MB</strong>
+<a href="https://github.com/dw733">GitHub</a>
+<a href="https://www.linkedin.com/in/mohamed-barakat-265957205/">LinkedIn</a>
+<a href="https://github.com/dw733/dw733/blob/main/resume/Resume_Mohamed_Barakat.pdf">Résumé ↗</a>
+</nav>
+<main>
+<header>
+<h1>Mohamed Barakat</h1>
+<p>I’m a third-year AI student at Durham College looking for a Summer 2027 placement in software development, data analysis or applied AI.</p>
+</header>
+<h2 class="label">Featured projects</h2>
+<div class="features">
+<a class="card" href="handover.html">
+<svg class="picture" style="background:#122f46" viewBox="0 0 360 180" aria-hidden="true">
+<g fill="#e6f2ff" font-size="13">
+<text x="24" y="34" font-weight="650">Overdue orders by site</text>
+<text x="24" y="73">Durham</text><text x="24" y="109">Bath</text><text x="24" y="145">Oshawa</text>
+<text x="315" y="73">57</text><text x="315" y="109">55</text><text x="315" y="145">41</text>
+</g>
+<path stroke="#38556b" stroke-width="14" d="M100 68H298M100 104H298M100 140H298"/>
+<path stroke="#82caff" stroke-width="14" d="M100 68H288.1M100 104H281.5M100 140H235.3"/>
+</svg>
+<div class="copy"><h3>Maintenance handover</h3>
+<p>Find an overdue order among 315 simulated records. Try closing it without evidence, then check what the next shift sees.</p>
+<div class="go">Try a handover <span>→</span></div></div></a>
+<a class="card" href="electricity.html">
+<svg class="picture" style="background:#e6e6fd" viewBox="0 0 360 180" aria-hidden="true">
+<text x="22" y="31" font-size="13" font-weight="650" fill="#312c62">Peak error · MW</text>
+<g stroke="#c0bfe1"><path d="M56 50H336M56 96H336M56 142H336"/></g>
+<g font-size="11" fill="#4b4779"><text x="18" y="54">2,000</text><text x="18" y="100">1,000</text><text x="42" y="146">0</text><text x="56" y="164">2024 Q1</text><text x="286" y="164">2025 Q4</text></g>
+<g fill="none" stroke-width="3" stroke-linejoin="round">
+<path stroke="#5142b9" d="M56 117L96 74L136 79.5L176 99L216 108L256 54.3L296 80L336 109"/>
+<path stroke="#a14627" stroke-dasharray="5 3" d="M56 115L96 66L136 96.5L176 112.6L216 113.6L256 53L296 98.6L336 108"/>
+</g>
+<g font-size="11" font-weight="650"><text x="210" y="31" fill="#5142b9">Trees</text><text x="261" y="31" fill="#a14627">Yesterday</text></g>
+</svg>
+<div class="copy"><h3>Ontario electricity demand</h3>
+<p>Boosted trees had the lowest average error. Repeating yesterday’s demand did better at peaks. Explore eight quarters.</p>
+<div class="go">Compare forecasts <span>→</span></div></div></a>
+<a class="card" href="soccer.html">
+<svg class="picture" style="background:#145447" viewBox="0 0 360 180" aria-hidden="true">
+<g stroke="#a0cec2" stroke-width="1.4" fill="none">
+<path d="M24 18H336V162H24Z M180 18V162 M24 48H77V132H24 M336 48H283V132H336 M24 70H41V110H24 M336 70H319V110H336"/>
+<circle cx="180" cy="90" r="29"/></g>
+<g fill="#d7f590"><circle cx="35.2" cy="24.2" r="3.6" fill="#ff9e6d"/><circle cx="181.9" cy="63.3" r="3.6"/><circle cx="175.6" cy="102.3" r="3.6" fill="#ff9e6d"/><circle cx="169.4" cy="141.4" r="3.6"/><circle cx="163.2" cy="48.9" r="3.6" fill="#ff9e6d"/><circle cx="156.9" cy="87.9" r="3.6"/><circle cx="150.7" cy="127.0" r="3.6" fill="#ff9e6d"/><circle cx="144.4" cy="34.5" r="3.6"/><circle cx="138.2" cy="73.5" r="3.6" fill="#ff9e6d"/><circle cx="132.0" cy="112.6" r="3.6"/><circle cx="125.7" cy="151.7" r="3.6" fill="#ff9e6d"/><circle cx="119.5" cy="59.1" r="3.6"/><circle cx="113.2" cy="98.2" r="3.6"/><circle cx="107.0" cy="137.3" r="3.6"/><circle cx="100.8" cy="44.7" r="3.6"/><circle cx="94.5" cy="83.8" r="3.6"/><circle cx="88.3" cy="122.9" r="3.6"/><circle cx="82.0" cy="30.3" r="3.6" fill="#ff9e6d"/><circle cx="75.8" cy="69.4" r="3.6"/><circle cx="69.6" cy="108.5" r="3.6" fill="#ff9e6d"/><circle cx="63.3" cy="147.6" r="3.6"/><circle cx="57.1" cy="55.0" r="3.6" fill="#ff9e6d"/><circle cx="50.8" cy="94.1" r="3.6"/><circle cx="44.6" cy="133.2" r="3.6" fill="#ff9e6d"/><circle cx="38.4" cy="40.6" r="3.6"/><circle cx="185.0" cy="79.7" r="3.6" fill="#ff9e6d"/><circle cx="178.8" cy="118.8" r="3.6"/><circle cx="172.5" cy="26.2" r="3.6" fill="#ff9e6d"/><circle cx="166.3" cy="65.3" r="3.6"/><circle cx="160.0" cy="104.4" r="3.6"/><circle cx="153.8" cy="143.5" r="3.6"/><circle cx="147.6" cy="50.9" r="3.6"/></g>
+</svg>
+<div class="copy"><h3>Centre-back training log</h3>
+<p>I played three seasons of varsity soccer. I built this log to see where I win tackles, lose aerial duels and complete passes.</p>
+<div class="go">Explore the pitch <span>→</span></div></div></a>
+</div>
+<h2 class="label">More interactive projects</h2>
+<a class="row" href="digits.html"><h3>Handwritten digits</h3><p>Draw a number and adjust the confidence cutoff for review.</p><span>→</span></a>
+<a class="row" href="iris.html"><h3>Iris classification</h3><p>Switch units to see when the classifier withholds a prediction.</p><span>→</span></a>
+<a class="row" href="bikes.html"><h3>Bike-sharing demand</h3><p>Find a quiet hour for maintenance and check how many days support it.</p><span>→</span></a>
+<a class="row" href="retail.html"><h3>RetailFlow</h3><p>Compare warehouse layouts with and without restocking trips.</p><span>→</span></a>
+<a class="row" href="housing.html"><h3>Ontario asking prices</h3><p>See how far location alone gets you with historical listings.</p><span>→</span></a>
+<a class="row" href="regression.html"><h3>Regression validation</h3><p>Check whether a better score on one split holds up across 15 comparisons.</p><span>→</span></a>
+</main>
+<footer>
+<span>All nine demos run in your browser.</span>
+<a href="https://github.com/dw733/applied-data-science-portfolio">Source code and project credits ↗</a>
+</footer>
+</body>
+</html>
