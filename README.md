@@ -8,6 +8,8 @@ I’m a third-year Honours Bachelor of Artificial Intelligence student at Durham
 
 All nine demos run in your browser. Try closing a work order without an owner, compare forecasts during peak demand or log a tackle on the pitch. The project repositories include the full code and instructions for running the Python apps locally.
 
+[Campus Nav · first place in Durham College’s Campus Navigation App Competition](https://www.linkedin.com/feed/update/urn:li:activity:7537598768356098049/) — Our team presented an accessible Figma prototype for finding classrooms and step-free routes.
+
 ## Applications and software testing
 
 | Project | What to try | Tools | Demo |
