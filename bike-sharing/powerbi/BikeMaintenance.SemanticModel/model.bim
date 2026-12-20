@@ -113,7 +113,7 @@
               "type": "m",
               "expression": [
                 "let",
-                "    Raw = Csv.Document(Web.Contents(\"https://raw.githubusercontent.com/dw733/Ai-data-course-work/main/bike-sharing/data/day.csv\"), [Delimiter=\",\", Columns=16, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Raw = Csv.Document(Web.Contents(\"https://raw.githubusercontent.com/MohamedWBarakat/applied-data-science-portfolio/main/bike-sharing/data/day.csv\"), [Delimiter=\",\", Columns=16, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
                 "    Headers = Table.PromoteHeaders(Raw, [PromoteAllScalars=true]),",
                 "    Typed = Table.TransformColumnTypes(Headers, {{\"dteday\", type date}, {\"cnt\", Int64.Type}, {\"weekday\", Int64.Type}, {\"mnth\", Int64.Type}, {\"workingday\", Int64.Type}, {\"weathersit\", Int64.Type}}, \"en-US\"),",
                 "    Renamed = Table.RenameColumns(Typed, {{\"dteday\",\"Date\"},{\"cnt\",\"Rentals\"},{\"weekday\",\"WeekdayCode\"},{\"mnth\",\"Month\"},{\"workingday\",\"WorkingDay\"},{\"weathersit\",\"WeatherCode\"}}),",

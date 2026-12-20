@@ -1,6 +1,6 @@
 # Maintenance Handover Desk
 
-Current standalone project: [dw733/maintenance-handover-tracker](https://github.com/dw733/maintenance-handover-tracker). This folder contains an earlier version of the project.
+Current standalone project: [MohamedWBarakat/maintenance-handover-tracker](https://github.com/MohamedWBarakat/maintenance-handover-tracker). This folder contains an earlier version of the project.
 
 **The next shift inherits every unclear work record.**
 

@@ -33,7 +33,7 @@ def visual(name,kind,x,y,width,height,roles,title):
 def build():
     evidence=json.loads((BIKE/"results/evidence.json").read_text())
     threshold=evidence["low_demand_threshold"]
-    source="https://raw.githubusercontent.com/dw733/Ai-data-course-work/main/bike-sharing/data/day.csv"
+    source="https://raw.githubusercontent.com/MohamedWBarakat/applied-data-science-portfolio/main/bike-sharing/data/day.csv"
     m=[
       "let",
       '    Raw = Csv.Document(Web.Contents("'+source+'"), [Delimiter=",", Columns=16, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),',

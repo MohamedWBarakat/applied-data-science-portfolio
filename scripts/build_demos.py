@@ -31,7 +31,7 @@ def with_navigation(key, repo, html):
     }.get(key, "")
     nav = f"""<nav aria-label="Project links" style="display:flex;justify-content:space-between;gap:12px;font-size:14px;margin-bottom:24px;font-weight:600">
 <a href="index.html">← All projects</a>
-<a href="https://github.com/dw733/{repo}">View on GitHub ↗</a>
+<a href="https://github.com/MohamedWBarakat/{repo}">View on GitHub ↗</a>
 </nav>"""
     html = html.replace("<main>", "<main>" + nav, 1)
     if note:
@@ -42,7 +42,7 @@ def with_navigation(key, repo, html):
 def build():
     pages = {}
     for key, (repo, revision, path) in PROJECTS.items():
-        url = f"https://raw.githubusercontent.com/dw733/{repo}/{revision}/{path}"
+        url = f"https://raw.githubusercontent.com/MohamedWBarakat/{repo}/{revision}/{path}"
         with urlopen(url, timeout=45) as response:
             pages[key] = with_navigation(key, repo, response.read().decode("utf-8"))
     for key, page in pages.items():

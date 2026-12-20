@@ -2,7 +2,7 @@
 
 I continued developing this group course project through a personal portfolio extension. The original team and contributions are listed below.
 
-Current standalone project: [dw733/retail-basket-layout-analysis](https://github.com/dw733/retail-basket-layout-analysis). This folder contains an earlier version of the project.
+Current standalone project: [MohamedWBarakat/retail-basket-layout-analysis](https://github.com/MohamedWBarakat/retail-basket-layout-analysis). This folder contains an earlier version of the project.
 
 The original Durham College Data Visualization group project is by Mohamed Barakat, Ahmed Barakat, Hasan Syed and Hoang Anh Nguyen. Mohamed led the story and contributed product-pair ranking and attachment analysis.
 

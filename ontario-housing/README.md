@@ -2,7 +2,7 @@
 
 I started this project in class and continued developing it for my portfolio.
 
-Current standalone project: [dw733/ontario-housing-price-regression](https://github.com/dw733/ontario-housing-price-regression). This folder contains an earlier version of the project.
+Current standalone project: [MohamedWBarakat/ontario-housing-price-regression](https://github.com/MohamedWBarakat/ontario-housing-price-regression). This folder contains an earlier version of the project.
 
 The original notebook constructed a Zolo-style estimate from the target price and included it as an input. That leaked the answer. The revised implementation replaces that workflow with an explicit allowlist of pre-estimate features and separate training, selection, calibration and test blocks.
 

@@ -2,7 +2,7 @@
 
 ## December 18, 2026
 
-I checked the [portfolio](https://dw733.github.io/applied-data-science-portfolio/) and all nine published demos. Each page loaded its results and linked back to the portfolio.
+I checked the [portfolio](https://mohamedwbarakat.github.io/applied-data-science-portfolio/) and all nine published demos. Each page loaded its results and linked back to the portfolio.
 
 The [browser checks](../scripts/check_demos.py) exercise the static pages in Chromium at 390 and 1,280 pixels wide. They cover work-order filtering and closure, player export and import, all eight electricity quarters, drawing a sample digit, the Iris units check and the report controls. They also check for horizontal page overflow and JavaScript errors. Both viewport runs passed.
 

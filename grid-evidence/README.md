@@ -1,6 +1,6 @@
 # Grid Evidence
 
-Current standalone project: [dw733/ontario-electricity-demand-forecasting](https://github.com/dw733/ontario-electricity-demand-forecasting). This folder contains an earlier version of the project.
+Current standalone project: [MohamedWBarakat/ontario-electricity-demand-forecasting](https://github.com/MohamedWBarakat/ontario-electricity-demand-forecasting). This folder contains an earlier version of the project.
 
 **An Ontario electricity forecast should come with its data problems attached.**
 

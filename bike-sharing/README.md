@@ -2,7 +2,7 @@
 
 I started this project in class and continued developing it for my portfolio.
 
-Current standalone project: [dw733/bike-sharing-demand-analysis](https://github.com/dw733/bike-sharing-demand-analysis). This folder contains an earlier version of the project.
+Current standalone project: [MohamedWBarakat/bike-sharing-demand-analysis](https://github.com/MohamedWBarakat/bike-sharing-demand-analysis). This folder contains an earlier version of the project.
 
 The revised daily bike-demand analysis is structured so someone can reproduce the metrics and inspect their denominators. The maintenance screen keeps filters, observation counts and simple forecast baselines visible.
 
