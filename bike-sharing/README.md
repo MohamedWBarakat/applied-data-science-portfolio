@@ -2,8 +2,6 @@
 
 I started this project in class and continued developing it for my portfolio.
 
-I used AI assistance when I ran into problems or gaps in my knowledge.
-
 Current standalone project: [dw733/bike-sharing-demand-analysis](https://github.com/dw733/bike-sharing-demand-analysis). This folder contains an earlier version of the project.
 
 The revised daily bike-demand analysis is structured so someone can reproduce the metrics and inspect their denominators. The maintenance screen keeps filters, observation counts and simple forecast baselines visible.
@@ -43,4 +41,3 @@ The PBIR JSON and field bindings are schema-checked. Native Power BI Desktop ren
 The lower-demand threshold is fixed from the 2011 training-year 25th percentile. It highlights observed candidate days; it does not identify an intra-day maintenance window, prove a weather effect or guarantee future demand. A local version would require an actual local dataset.
 
 The original [dashboard SVG](dashboard.svg) is retained as a historical coursework visual. New claims come from the reproducible pipeline.
-

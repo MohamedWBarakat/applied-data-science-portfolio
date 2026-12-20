@@ -4,7 +4,7 @@ I’m a third-year Honours Bachelor of Artificial Intelligence student at Durham
 
 [GitHub profile](https://github.com/dw733) · [Résumé](https://github.com/dw733/dw733/blob/main/resume/Resume_Mohamed_Barakat.pdf) · [LinkedIn](https://www.linkedin.com/in/mohamed-barakat-265957205/)
 
-[**Open the interactive portfolio**](https://dw733.github.io/applied-data-science-portfolio/)
+[**Try all nine projects in your browser**](https://dw733.github.io/applied-data-science-portfolio/)
 
 All nine demos run in your browser. Try closing a work order without an owner, compare forecasts during peak demand or log a tackle on the pitch. The project repositories include the full code and instructions for running the Python apps locally.
 
@@ -36,4 +36,4 @@ All nine demos run in your browser. Try closing a work order without an owner, c
 
 The folders here preserve earlier versions and team credit. The linked repositories above contain the current code, results and tests. The bike-sharing demo runs in the browser. The separate Power BI source passed schema and binding checks, with Windows Desktop verification still outstanding.
 
-These projects are independent of my employers. Retail distances and handover records are simulated. The electricity analysis uses historical provincial data. AI assistance used for personal projects and extensions.
+These projects are independent of my employers. Retail distances and handover records are simulated. The electricity analysis uses historical provincial data.

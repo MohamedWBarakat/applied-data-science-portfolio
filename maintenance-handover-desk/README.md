@@ -1,9 +1,5 @@
 # Maintenance Handover Desk
 
-Student learning project.
-
-I used AI assistance when I ran into problems or gaps in my knowledge.
-
 Current standalone project: [dw733/maintenance-handover-tracker](https://github.com/dw733/maintenance-handover-tracker). This folder contains an earlier version of the project.
 
 **The next shift inherits every unclear work record.**
@@ -72,9 +68,7 @@ The suite exercises rejected closures and atomicity, saved before/after evidence
 - `app.py`: JSON and export routes.
 - `web/`: responsive review desk, record history, import preview and audit view.
 - `data/`: documented demonstration fixtures and a mixed-quality import example.
-- [docs/INTERVIEW_GUIDE.md](docs/INTERVIEW_GUIDE.md): explanation prompts and suggested next experiments.
 
 ## What I learned
 
 This project helped me practise organizing records, preparing reports, checking incomplete information and keeping track of corrections. This is an independent student project with no employer affiliation or endorsement.
-

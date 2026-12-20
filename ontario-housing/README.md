@@ -2,8 +2,6 @@
 
 I started this project in class and continued developing it for my portfolio.
 
-I used AI assistance when I ran into problems or gaps in my knowledge.
-
 Current standalone project: [dw733/ontario-housing-price-regression](https://github.com/dw733/ontario-housing-price-regression). This folder contains an earlier version of the project.
 
 The original notebook constructed a Zolo-style estimate from the target price and included it as an input. That leaked the answer. The revised implementation replaces that workflow with an explicit allowlist of pre-estimate features and separate training, selection, calibration and test blocks.
@@ -44,4 +42,4 @@ Real-data outputs go to an ignored results/private folder. Raw housing files are
 
 The rewritten [notebook](Ontario-Housing.ipynb) follows the same pipeline. The [historical coursework report](Original-Report.md) is explicitly superseded; its original performance and model-ranking claims are not current results.
 
-[Demo evidence](results/demo/evidence.json) · [Walkthrough](INTERVIEW_GUIDE.md).
+[Demo evidence](results/demo/evidence.json)
